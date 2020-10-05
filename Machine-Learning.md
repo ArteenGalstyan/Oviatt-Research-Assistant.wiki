@@ -83,7 +83,7 @@ Other things to look at:
  Recommendation Systems:
 
   - Candidate Generation -> Apiori -> Frequent Pattern Matching tree, cosine similarity, dot product of vectors
-  - Sorting
+  - Scoring
   - Re-ranking
  
  [Contextual aware recommendation systems](http://ceur-ws.org/Vol-791/paper3.pdf)
