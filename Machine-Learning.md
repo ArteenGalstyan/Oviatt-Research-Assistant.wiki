@@ -77,13 +77,4 @@ Other things to look at:
 
 - [Interpretable Machine Learning Online Book](https://christophm.github.io/interpretable-ml-book/index.html)
 - [Reinforcement Learning PDF Book](http://incompleteideas.net/book/RLbook2020.pdf)
-
----
-
- Recommendation Systems:
-
-  - Candidate Generation -> Apiori -> Frequent Pattern Matching tree, cosine similarity, dot product of vectors
-  - Scoring
-  - Re-ranking
- 
- [Contextual aware recommendation systems](http://ceur-ws.org/Vol-791/paper3.pdf)
+- [Contextual aware recommendation systems](http://ceur-ws.org/Vol-791/paper3.pdf)
